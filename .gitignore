@@ -1,0 +1,21 @@
+# Python
+venv311/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Keras model dosyalari (GitHub 100MB sinirini aser)
+*.keras
+*.h5
+
+# Augmented gorsel dosyalari (script yeniden uretebilir)
+black/paper/aug_*
+
+# IDE
+.vscode/
+.idea/
